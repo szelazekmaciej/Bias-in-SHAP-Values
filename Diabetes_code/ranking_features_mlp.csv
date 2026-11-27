@@ -1,0 +1,9 @@
+feature,1:49,1:19,1:9,3:17,1:4
+Insulin,1,1,1,1,1
+Glucose,2,2,2,2,2
+BloodPressure,3,3,3,3,3
+SkinThickness,4,4,4,4,4
+Pregnancies,6,6,6,6,5
+Age,5,5,5,5,6
+BMI,7,7,7,7,7
+DiabetesPedigreeFunction,8,8,8,8,8

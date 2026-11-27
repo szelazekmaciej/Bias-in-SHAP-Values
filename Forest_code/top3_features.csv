@@ -1,0 +1,4 @@
+dataset,rank,feature
+Forest,1,Horizontal_Distance_To_Roadways
+Forest,2,Horizontal_Distance_To_Fire_Points
+Forest,3,Wilderness_Area3

@@ -1,0 +1,5 @@
+dataset,model,indicator,features,rho_shapvar_vs_indicator,rho_lo,rho_hi,rho_shapvar_vs_IR,rho_indicator_vs_IR
+Satimage,rf,PCS,top3,-0.8999999999999998,-0.8999999999999998,-0.4999999999999999,1.0,-0.8999999999999998
+Satimage,rf,PCS,all,-0.8999999999999998,-1.0,-0.6,1.0,-0.8999999999999998
+Satimage,rf,Jaccard_PCS,top3,-1.0,-1.0,-0.7,1.0,-1.0
+Satimage,rf,Jaccard_PCS,all,-1.0,-1.0,-0.7,1.0,-1.0

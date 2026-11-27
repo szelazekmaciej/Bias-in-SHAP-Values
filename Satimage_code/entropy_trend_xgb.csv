@@ -1,0 +1,6 @@
+dataset,method,top_n,rho_entropy_vs_IR,p_perm
+Satimage,xgb,1,1.0,0.0163967206558688
+Satimage,xgb,2,1.0,0.0157968406318736
+Satimage,xgb,3,1.0,0.0151969606078784
+Satimage,xgb,4,1.0,0.0143971205758848
+Satimage,xgb,5,0.8944271909999157,0.0529588766298896

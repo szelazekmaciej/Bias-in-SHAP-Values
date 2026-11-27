@@ -1,0 +1,6 @@
+dataset,method,top_n,rho_entropy_vs_IR,p_perm
+Diabetes,poly,1,1.0,0.01999600079984
+Diabetes,poly,2,1.0,0.0165966806638672
+Diabetes,poly,3,1.0,0.0163967206558688
+Diabetes,poly,4,1.0,0.017996400719856
+Diabetes,poly,5,1.0,0.0147970405918816

@@ -1,0 +1,5 @@
+dataset,model,indicator,features,rho_shapvar_vs_indicator,rho_lo,rho_hi,rho_shapvar_vs_IR,rho_indicator_vs_IR
+Satimage,poly,VMP,top3,0.8999999999999998,-0.3524999999999998,1.0,0.8999999999999998,0.7
+Satimage,poly,VMP,all,0.8999999999999998,-0.1999999999999999,1.0,0.8999999999999998,0.7
+Satimage,poly,Within_VMP,top3,-0.6,-0.8999999999999998,0.7,0.8999999999999998,-0.7999999999999999
+Satimage,poly,Within_VMP,all,-0.6,-0.8999999999999998,0.6,0.8999999999999998,-0.7999999999999999

@@ -1,0 +1,5 @@
+dataset,model,indicator,features,rho_shapvar_vs_indicator,rho_lo,rho_hi,rho_shapvar_vs_IR,rho_indicator_vs_IR
+Mammography,rf,PCS,top3,-1.0,-1.0,-0.6,1.0,-1.0
+Mammography,rf,PCS,all,-0.8999999999999998,-1.0,-0.7999999999999999,0.8999999999999998,-1.0
+Mammography,rf,Jaccard_PCS,top3,-1.0,-1.0,-0.6,1.0,-1.0
+Mammography,rf,Jaccard_PCS,all,-0.8999999999999998,-1.0,-0.7999999999999999,0.8999999999999998,-1.0

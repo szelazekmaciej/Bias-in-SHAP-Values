@@ -1,0 +1,5 @@
+dataset,model,indicator,features,rho_shapvar_vs_indicator,rho_lo,rho_hi,rho_shapvar_vs_IR,rho_indicator_vs_IR
+Mammography,mlp,VMP,top3,0.3,0.3,0.7999999999999999,1.0,0.3
+Mammography,mlp,VMP,all,0.3,0.3,0.7999999999999999,1.0,0.3
+Mammography,mlp,Within_VMP,top3,-0.3999999999999999,-0.8999999999999998,0.0999999999999999,1.0,-0.3999999999999999
+Mammography,mlp,Within_VMP,all,-0.3999999999999999,-0.8999999999999998,0.0999999999999999,1.0,-0.3999999999999999

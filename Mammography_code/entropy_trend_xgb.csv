@@ -1,0 +1,6 @@
+dataset,method,top_n,rho_entropy_vs_IR,p_perm
+Mammography,xgb,1,1.0,0.0165966806638672
+Mammography,xgb,2,1.0,0.0175964807038592
+Mammography,xgb,3,1.0,0.0147970405918816
+Mammography,xgb,4,1.0,0.0151969606078784
+Mammography,xgb,5,1.0,0.0185962807438512
